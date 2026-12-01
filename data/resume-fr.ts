@@ -230,6 +230,13 @@ export const data = {
       description:
         "Création d'une plateforme géolocalisée qui met en relation les clients avec les prestataires vérifiés les plus proches pour le lavage auto et moto à domicile, en réservation immédiate ou programmée. Utilisée par plus de 2 500 clients et 150 prestataires actifs.",
     },
+    {
+      name: "Diabolus - Plateforme de gestion du diabète",
+      link: "https://diabolus.eu/fr",
+      techStack: "Next.js, Laravel, MySQL",
+      description:
+        "Création d'une plateforme de gestion du diabète avec application web et site vitrine, aidant les patients à calculer leurs doses d'insuline grâce à une base de plus de 3 000 aliments, à suivre leur glycémie et leurs repas, et à partager des rapports avec les professionnels de santé. Disponible en 7 langues avec des offres Gratuite et Premium.",
+    },
   ],
   education: [
     {
@@ -246,17 +253,17 @@ export const data = {
   languages: [
     {
       language: "Arabe",
-      proficiency: "Langue maternelle",
+      proficiency: "",
       level: 5,
     },
     {
       language: "Anglais",
-      proficiency: "Professionnel",
+      proficiency: "",
       level: 4,
     },
     {
       language: "Français",
-      proficiency: "Conversationnel",
+      proficiency: "",
       level: 3,
     },
   ],

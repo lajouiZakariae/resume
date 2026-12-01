@@ -150,6 +150,13 @@ export const data = {
       description:
         "Built a geolocated platform that connects customers with the nearest verified providers for at-home car and motorbike washing, with immediate or scheduled booking. Used by 2,500+ customers and 150+ active providers.",
     },
+    {
+      name: "Diabolus - Diabetes Management Platform",
+      link: "https://diabolus.eu/en",
+      techStack: "Next.js, Laravel, MySQL",
+      description:
+        "Built a diabetes management platform with a web app and marketing site, helping patients calculate insulin doses using a database of 3,000+ foods, track glycaemia and meals, and share reports with healthcare professionals. Supports 7 languages with Free and Premium subscription plans.",
+    },
   ],
   education: [
     {
@@ -166,17 +173,17 @@ export const data = {
   languages: [
     {
       language: "Arabic",
-      proficiency: "Native",
+      proficiency: "",
       level: 5,
     },
     {
       language: "English",
-      proficiency: "Professional",
+      proficiency: "",
       level: 4,
     },
     {
       language: "French",
-      proficiency: "Conversational",
+      proficiency: "",
       level: 3,
     },
   ],
