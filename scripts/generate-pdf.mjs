@@ -63,8 +63,8 @@ try {
     await page.pdf({
       path: `resume/resume-${language}.pdf`,
       format: "A4",
+      preferCSSPageSize: true,
       printBackground: true,
-      margin: { top: "10mm", bottom: "10mm", left: "10mm", right: "10mm" },
     });
     console.log(`Created resume/resume-${language}.pdf`);
   }
