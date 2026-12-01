@@ -1,8 +1,7 @@
-import { getResumeData } from "@/lib";
+import type { ResumeData } from "@/lib";
 
-const { languages } = getResumeData();
-
-export default function Languages() {
+export default function Languages({ data }: { data: ResumeData }) {
+  const { languages } = data;
   return (
     <section className="resume-section resume-section--compact">
       <h2 className="resume-section__heading">Languages</h2>

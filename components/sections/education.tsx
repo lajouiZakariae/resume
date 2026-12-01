@@ -1,8 +1,7 @@
-import { getResumeData } from "@/lib";
+import type { ResumeData } from "@/lib";
 
-const { education } = getResumeData();
-
-export default function Education() {
+export default function Education({ data }: { data: ResumeData }) {
+  const { education } = data;
   return (
     <section className="resume-section resume-section--compact">
       <h2 className="resume-section__heading">Education</h2>

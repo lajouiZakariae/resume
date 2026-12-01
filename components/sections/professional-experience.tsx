@@ -1,8 +1,7 @@
-import { getResumeData } from "@/lib";
+import type { ResumeData } from "@/lib";
 
-const { workExperience } = getResumeData();
-
-export default function ProfessionalExperience() {
+export default function ProfessionalExperience({ data }: { data: ResumeData }) {
+  const { workExperience } = data;
   return (
     <section className="resume-section">
       <h2 className="resume-section__heading">Professional Experience</h2>

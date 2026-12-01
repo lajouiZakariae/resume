@@ -1,8 +1,7 @@
-import { getResumeData, removeProtocol } from "@/lib";
+import { removeProtocol, type ResumeData } from "@/lib";
 
-const { projects } = getResumeData();
-
-export default function Projects() {
+export default function Projects({ data }: { data: ResumeData }) {
+  const { projects } = data;
   return (
     <section className="resume-section resume-section--compact">
       <h2 className="resume-section__heading">Notable Projects</h2>
