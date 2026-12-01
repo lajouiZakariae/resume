@@ -32,7 +32,9 @@ try {
     let ready = false;
     for (let attempt = 0; attempt < 90; attempt += 1) {
       if (server.exitCode !== null) {
-        throw new Error("Next.js exited before the resume site became available.");
+        throw new Error(
+          "Next.js exited before the resume site became available.",
+        );
       }
       if (await isServerReady()) {
         ready = true;
@@ -47,7 +49,8 @@ try {
   }
 
   await mkdir("resume", { recursive: true });
-  const edgePath = "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
+  const edgePath =
+    "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
   browser = await puppeteer.launch({
     headless: true,
     ...(process.env.PUPPETEER_EXECUTABLE_PATH
@@ -61,12 +64,12 @@ try {
   for (const language of ["fr", "en"]) {
     await page.goto(`${baseUrl}/${language}`, { waitUntil: "networkidle0" });
     await page.pdf({
-      path: `resume/resume-${language}.pdf`,
+      path: `resume/zakariae-lajoui-resume-${language}.pdf`,
       format: "A4",
       preferCSSPageSize: true,
       printBackground: true,
     });
-    console.log(`Created resume/resume-${language}.pdf`);
+    console.log(`Created resume/zakariae-lajoui-resume-${language}.pdf`);
   }
 } finally {
   await browser?.close();
