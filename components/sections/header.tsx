@@ -72,7 +72,7 @@ export default function Header({ data }: { data: ResumeData }) {
   return (
     <header className="resume-header">
       <h1 className="resume-header__name">{name}</h1>
-      <div className="resume-header__title">{role}</div>
+      <div className="resume-header__title mb-2">{role}</div>
       <div className="resume-header__contact">
         {contacts.map(({ label, href, icon }, index) => (
           <>
