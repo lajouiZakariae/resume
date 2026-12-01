@@ -11,7 +11,9 @@ export default function ProfessionalExperience({
   return (
     <section className="resume-section">
       <h2 className="resume-section__heading">
-        {language === "en" ? "Professional Experience" : "Expérience professionnelle"}
+        {language === "en"
+          ? "Professional Experience"
+          : "Expérience professionnelle"}
       </h2>
       <div className="resume-section__content">
         {workExperience.map((experience) => (
