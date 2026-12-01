@@ -1,10 +1,10 @@
-import { removeProtocol, type ResumeData } from "@/lib";
+import { removeProtocol, type Language, type ResumeData } from "@/lib";
 
-export default function Projects({ data }: { data: ResumeData }) {
+export default function Projects({ data, language }: { data: ResumeData; language: Language }) {
   const { projects } = data;
   return (
     <section className="resume-section resume-section--compact">
-      <h2 className="resume-section__heading">Notable Projects</h2>
+      <h2 className="resume-section__heading">{language === "en" ? "Notable Projects" : "Projets notables"}</h2>
       <div className="resume-section__content">
         {projects.map((project) => (
           <article key={project.name} className="resume-project">
@@ -15,7 +15,7 @@ export default function Projects({ data }: { data: ResumeData }) {
               </a>
             </div>
             <div className="resume-project__tech">
-              Tech Stack: {project.techStack}
+              {language === "en" ? "Tech Stack" : "Technologies"}: {project.techStack}
             </div>
             <div className="resume-project__description">
               {project.description}

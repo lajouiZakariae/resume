@@ -12,12 +12,12 @@ export default function Resume({ language }: { language: Language }) {
 
   return (
     <div className={`resume ${inter.className}`} lang={language}>
-      <Header data={resume} />
-      <ProfessionalExperience data={resume} />
-      <TechnicalSkills data={resume} />
-      <Projects data={resume} />
-      <Education data={resume} />
-      <Languages data={resume} />
+      <Header data={resume} language={language} />
+      <ProfessionalExperience data={resume} language={language} />
+      <TechnicalSkills data={resume} language={language} />
+      <Projects data={resume} language={language} />
+      <Education data={resume} language={language} />
+      <Languages data={resume} language={language} />
     </div>
   );
 }

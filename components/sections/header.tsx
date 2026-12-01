@@ -1,9 +1,9 @@
-import { removeProtocol, type ResumeData } from "@/lib";
+import { removeProtocol, type Language, type ResumeData } from "@/lib";
 import { GithubIcon } from "../icons/github";
 import { EmailIcon } from "../icons/email";
 import { PhoneIcon } from "../icons/phone";
 
-export default function Header({ data }: { data: ResumeData }) {
+export default function Header({ data }: { data: ResumeData; language: Language }) {
   const { name, role, information } = data;
 
   const contacts = [

@@ -1,10 +1,10 @@
-import type { ResumeData } from "@/lib";
+import type { Language, ResumeData } from "@/lib";
 
-export default function Languages({ data }: { data: ResumeData }) {
+export default function Languages({ data, language }: { data: ResumeData; language: Language }) {
   const { languages } = data;
   return (
     <section className="resume-section resume-section--compact">
-      <h2 className="resume-section__heading">Languages</h2>
+      <h2 className="resume-section__heading">{language === "en" ? "Languages" : "Langues"}</h2>
       <div className="resume-section__content">
         <div className="resume-languages__list">
           {languages.map((language) => (

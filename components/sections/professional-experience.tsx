@@ -1,10 +1,18 @@
-import type { ResumeData } from "@/lib";
+import type { Language, ResumeData } from "@/lib";
 
-export default function ProfessionalExperience({ data }: { data: ResumeData }) {
+export default function ProfessionalExperience({
+  data,
+  language,
+}: {
+  data: ResumeData;
+  language: Language;
+}) {
   const { workExperience } = data;
   return (
     <section className="resume-section">
-      <h2 className="resume-section__heading">Professional Experience</h2>
+      <h2 className="resume-section__heading">
+        {language === "en" ? "Professional Experience" : "Expérience professionnelle"}
+      </h2>
       <div className="resume-section__content">
         {workExperience.map((experience) => (
           <article key={experience.company} className="resume-experience__item">
